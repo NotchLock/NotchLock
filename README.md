@@ -27,7 +27,7 @@ Hover over the notch (or press ⌥⌘N) and it drops down. Move away and it tuck
 - [Music and video](#music-and-video)
 - [Calendar](#calendar)
 - [Timer, Pomodoro and stopwatch](#timer-pomodoro-and-stopwatch)
-- [Study button and stats](#study-button-and-stats-pro)
+- [Lock In and stats](#lock-in-and-stats-pro)
 - [Study planner](#study-planner-pro)
 - [Distraction blocking](#distraction-blocking-pro)
 - [Quick add shortcuts](#quick-add-shortcuts-pro)
@@ -87,21 +87,19 @@ Most of NotchLock is free, for as long as you like. Pro adds the study tools. Ev
 
 Along the top, either side of the camera, are buttons for Files and Settings.
 
-**The closed notch** still shows what's happening, in small "ears" either side of the camera:
+**The closed notch** still shows what's happening, in small "ears" either side of the camera, with one thing on each side:
 
-- Album art on the left and moving sound bars on the right while music plays
-- The running timer, with or without seconds
-- Your current study block and how many minutes are left in it
-- A countdown to your next event, starting 15 minutes before it begins (you can change how early)
-- A thin progress line along the bottom edge for the current study block
+- **Left:** the album art of what's playing
+- **Right:** the most important of these: a countdown to your next event (from 15 minutes before it starts, and you can change how early), the running timer, a lock while you're locked in, or moving sound bars while music plays
 
-You can switch each of these on or off in Settings → Appearance. The ears are always the same width on both sides, so the notch stays centred on the camera.
+You can switch each of these on or off in Settings → Appearance. The ears are always the same slim width on both sides, so the notch stays small and centred on the camera.
 
 **Make it your own** (Settings → Appearance):
 
 - **Size:** make the open notch 80% to 130% of its normal size. At the smallest size, the top buttons switch to icons only, so nothing slides under the camera.
 - **Shade:** pure black by default, the darkest your screen can show. You can lift it to a dark grey.
 - **Album colour:** tint the open notch with the colours of the album art or the video's site.
+- **Glass:** make the open notch see-through glass instead of black. On macOS 26 it uses Apple's Liquid Glass; on older macOS, a frosted glass look.
 - **Let notch sit on screen:** on screens without a real notch, keep the notch visible all the time, not just when you hover.
 
 **Opening and closing** (Settings → General): change the hover delay (0 to 0.6 seconds) and the close delay, turn on haptic feedback on the trackpad when the notch opens, use 24-hour time, and choose whether NotchLock shows on external displays.
@@ -140,13 +138,13 @@ You can switch each of these on or off in Settings → Appearance. The ears are 
 
 The timer runs along the bottom of the open notch.
 
-- **Timer:** tap a preset or type a custom time in hours and minutes. You can change the presets in Settings → Timer.
+- **Timer:** tap a preset, or press Custom and type a time as HH : MM. Click any digit to change it. You can change the presets in Settings → Timer.
 - **Pomodoro:** 25 minutes focus, 5 minute break, and a 15 minute long break every 4 rounds. You can change all of these, and turn on *Start the next round automatically*. The notch shows which round you're up to, like "Focus 2/4".
 - **Stopwatch:** counts up.
 
 **Full-screen timer.** Click the hourglass on the timer bar for a big timer with a progress ring that fills the whole screen. Turn on *Open full screen when a timer starts* to always get it. Press Esc to leave.
 
-**Lock-screen timer.** With *Show the timer on the lock screen* on, your timer stays visible when you lock your Mac, and the display stays awake while it runs. So you can lock your laptop, walk away, and still see the time from across the room.
+**On the lock screen.** With *Show the notch on the lock screen* on, the closed notch stays visible when you lock your Mac while music plays, a timer runs or you're locked in. While a timer runs, the display stays awake, so you can lock your laptop, walk away, and still see the time from across the room.
 
 **Alarms.** Choose the alarm sound, how long it rings (once, or up to 5 minutes), and whether your music pauses when it rings. There's also a separate chime for when a timer or study block ends, and optional alerts when a study block starts or ends.
 
@@ -154,15 +152,15 @@ Every timer, Pomodoro round and stopwatch session is added to your study stats a
 
 ---
 
-## Study button and stats (Pro)
+## Lock In and stats (Pro)
 
-**The Study button** counts how long you study in the background, with no timer running. Press it to start and again to stop, and the time goes into your stats. It keeps counting even if you restart your Mac. If your calendar shows a subject at the time, the session is filed under that subject.
+**The Lock In button** counts how long you study in the background, with no timer running. Press it to start and again to stop, and the time goes into your stats. It keeps counting even if you restart your Mac. If your calendar shows a subject at the time, the session is filed under that subject.
 
 **Stats in the notch.** Switch the right side to Stats to see your streak, today's time, this week's time and a 7-day chart.
 
 **Full stats** are in Settings → Study:
 
-- **Overview:** your streak (it glows while it's alive), time today, this week, and the number of timers, Pomodoros, stopwatch and Study sessions.
+- **Overview:** your streak (it glows while it's alive), time today, this week, and the number of timers, Pomodoros, stopwatch and Lock In sessions.
 - **Activity:** bars for the last 7 days, with a dashed line at your daily average.
 - **Subjects:** hours this week for each subject, and progress towards each subject's exam goal ("6h of 10h · exam in 4 days").
 - **History:** a month calendar with a dot on every day you studied. Pick a day to see exactly what you did.
@@ -192,7 +190,7 @@ Settings → Planner builds your study timetable for you.
 
 ## Distraction blocking (Pro)
 
-Turn on *Block distractions while timer is running* (or *while studying*, for the Study button) in Settings → Timer. While you focus, NotchLock **hides** chat, game and streaming apps the moment they come to the front: Discord, Messages, FaceTime, WhatsApp, Telegram, Messenger, Steam, Epic Games, Battle.net, Roblox, Minecraft, Lunar Client, the TV app, Netflix and Apple Arcade.
+Turn on *Block distractions while timer is running* (or *while studying*, for Lock In) in Settings → Timer. While you focus, NotchLock **hides** chat, game and streaming apps the moment they come to the front: Discord, Messages, FaceTime, WhatsApp, Telegram, Messenger, Steam, Epic Games, Battle.net, Roblox, Minecraft, Lunar Client, the TV app, Netflix and Apple Arcade.
 
 - Apps are hidden, not quit, so you never lose anything.
 - Pomodoro breaks don't count, so you can reply to messages on your break.
@@ -244,10 +242,10 @@ You can change all three shortcuts in Settings → Shortcuts. They don't need an
 - **The scrub bar moves smoothly** between updates, and album art is retried every 15 seconds if it doesn't load the first time.
 - **Podcasts, ads and local files in Spotify** don't break the display.
 - **The last player you used wins.** If Spotify and a YouTube video are both open, the notch shows whichever you played most recently.
-- **The Study button taps the trackpad** to confirm when you finish a session.
+- **Lock In taps the trackpad** to confirm when you finish a session.
 - **Long calendar events** (10 hours or more, like "Term 4" or "Exam period") are ignored by the planner, so they don't block whole days.
-- **Calendar events named after a subject** count as study blocks, even ones you made yourself, so the notch shows them with minutes left.
-- **Study or Work wording.** Choose what you use NotchLock for in Settings → General. *Work* changes the words throughout: Study becomes Lock In, subjects become projects, exams become deadlines, and the exam scan looks for words like "deadline", "launch" and "submission" instead.
+- **Calendar events named after a subject** count as study blocks, even ones you made yourself, so Lock In files your time under that subject.
+- **Study or Work wording.** Choose what you use NotchLock for in Settings → General. *Work* changes the words throughout: subjects become projects, exams become deadlines, and the exam scan looks for words like "deadline", "launch" and "submission" instead.
 - **The menu bar icon** shows your trial days left, and has shortcuts to open the notch, Files, Settings and updates. You can hide it in Settings → General.
 - **Reset settings** (Settings → General) puts the look and behaviour back to default but keeps your stats, subjects and connections.
 - **Reset all permissions** (Settings → Advanced) fixes most "it looks switched on but doesn't work" problems. It clears every permission and restarts NotchLock so macOS asks again.
