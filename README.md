@@ -90,7 +90,7 @@ Along the top, either side of the camera, are buttons for Files and Settings.
 **The closed notch** still shows what's happening, in small "ears" either side of the camera, with one thing on each side:
 
 - **Left:** the album art of what's playing
-- **Right:** the most important of these: a countdown to your next event (from 15 minutes before it starts, and you can change how early), the running timer, a lock while you're locked in, or moving sound bars while music plays
+- **Right:** the most important of these: the running timer, a lock while you're locked in, or moving sound bars while music plays. Your next event pops up here for a few seconds 15 minutes before it starts (you can change how early) and again a minute before.
 
 You can switch each of these on or off in Settings → Appearance. The ears are always the same slim width on both sides, so the notch stays small and centred on the camera.
 
@@ -100,7 +100,7 @@ You can switch each of these on or off in Settings → Appearance. The ears are 
 - **Shade:** pure black by default, the darkest your screen can show. You can lift it to a dark grey.
 - **Album colour:** tint the open notch with the colours of the album art or the video's site.
 - **Glass:** make the open notch see-through glass instead of black. On macOS 26 it uses Apple's Liquid Glass; on older macOS, a frosted glass look.
-- **Let notch sit on screen:** on screens without a real notch, keep the notch visible all the time, not just when you hover.
+- **Let notch sit on screen:** on screens without a real notch, keep the notch visible all the time. With it off, the top of the screen stays clear: the notch opens when you hover, and only pops up briefly when a timer finishes or something is saved.
 
 **Opening and closing** (Settings → General): change the hover delay (0 to 0.6 seconds) and the close delay, turn on haptic feedback on the trackpad when the notch opens, use 24-hour time, and choose whether NotchLock shows on external displays.
 
@@ -210,13 +210,13 @@ Turn either on and change the keys in Settings → Shortcuts.
 
 ## Files, AirDrop and Share
 
-**The shelf.** Drag files onto the notch and they wait on the shelf until you drag them out somewhere else. It's handy for moving files between apps, desktops or full-screen windows. Start dragging a file towards the notch and it opens by itself, a little before you reach it. Dropping a file on the open notch jumps to the Files page.
+**The shelf.** Drag files onto the notch and they wait on the shelf until you drag them out somewhere else. Once another app takes a file, it leaves the shelf (the file itself is never moved or deleted), and files keep their exact names. It's handy for moving files between apps, desktops or full-screen windows. Start dragging a file towards the notch and it opens by itself, a little before you reach it. Dropping a file on the open notch jumps to the Files page.
 
 It works with more than files: photos from Photos, Mail attachments and images from web pages work too.
 
 **Send box.** Drop files on the left half to **AirDrop** them, or the right half to open the **Share** menu (Messages, Mail, Notes and more). The shelf also has **AirDrop all** and **Share all** buttons. Press Esc to close either popup. If AirDrop can't send because Wi-Fi or Bluetooth is off, NotchLock tells you instead of doing nothing.
 
-Open the Files page from the folder icon at the top of the notch, or from the menu bar icon.
+Open the Files page from the folder icon at the top of the notch, the menu bar icon, or **⌥⌘F**.
 
 ---
 
@@ -227,9 +227,10 @@ Open the Files page from the folder icon at the top of the notch, or from the me
 | **⌥⌘N** | Open or close the notch |
 | **⌥⌘T** | Reminder quick add (Pro) |
 | **⌥⌘E** | Calendar quick add (Pro) |
+| **⌥⌘F** | Open or close the file shelf |
 | **Esc** | Leave the full-screen timer, stop a ringing alarm, close AirDrop or Share |
 
-You can change all three shortcuts in Settings → Shortcuts. They don't need any extra permission.
+You can change all of these in Settings → Shortcuts, or during setup. They don't need any extra permission.
 
 ---
 
